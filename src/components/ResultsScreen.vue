@@ -140,8 +140,8 @@ function rise() {
 }
 
 .crisis {
-  margin-bottom: 32px;
-  padding: 18px 20px;
+  margin-bottom: 36px;
+  padding: 22px 24px;
   border-radius: 12px;
   background: var(--warn-soft);
   border: 1px solid #e5c9bc;
@@ -156,7 +156,7 @@ function rise() {
 
 .readout p {
   font-size: 22px;
-  line-height: 1.55;
+  line-height: 1.68;
   color: var(--ink);
 }
 
@@ -168,20 +168,21 @@ function rise() {
 }
 
 .pattern {
-  padding: 20px 22px;
+  padding: 24px 26px;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 14px;
 }
 
 .pattern h3 {
-  font-size: 21px;
+  font-size: 22px;
   font-weight: 600;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .pattern p {
-  font-size: 19px;
+  font-size: 19.5px;
+  line-height: 1.6;
   color: var(--ink-soft);
 }
 
@@ -198,23 +199,23 @@ function rise() {
 }
 
 .onething__action {
-  font-size: 23px;
+  font-size: 24px;
   font-weight: 600;
-  line-height: 1.35;
+  line-height: 1.42;
 }
 
 .onething__why {
-  margin-top: 10px;
-  font-size: 19px;
-  line-height: 1.5;
+  margin-top: 12px;
+  font-size: 19.5px;
+  line-height: 1.6;
   color: var(--ink-soft);
 }
 
 .plan {
-  margin-top: 48px;
+  margin-top: 56px;
   display: flex;
   flex-direction: column;
-  gap: 44px;
+  gap: 56px;
 }
 
 .plan__heading {
@@ -225,10 +226,11 @@ function rise() {
 
 .plan__kicker {
   margin-bottom: 0;
+  font-size: 14px;
 }
 
 .action {
-  padding: 18px 0;
+  padding: 24px 0;
   border-bottom: 1px solid var(--line);
 }
 
@@ -237,31 +239,32 @@ function rise() {
 }
 
 .action__what {
-  font-size: 21px;
+  font-size: 21.5px;
   font-weight: 600;
-  line-height: 1.4;
+  line-height: 1.45;
 }
 
 .action__why {
-  margin-top: 6px;
-  font-size: 19px;
+  margin-top: 10px;
+  font-size: 19.5px;
+  line-height: 1.6;
   color: var(--ink-soft);
 }
 
 .action__time {
-  margin-top: 8px;
+  margin-top: 12px;
   color: var(--accent-ink);
 }
 
 .bet {
-  margin-top: 56px;
-  padding: 28px 26px;
+  margin-top: 64px;
+  padding: 30px 28px;
   border-left: 3px solid var(--accent);
   background: var(--panel);
   border-radius: 0 14px 14px 0;
-  font-size: 21px;
+  font-size: 22px;
   font-style: italic;
-  line-height: 1.5;
+  line-height: 1.62;
   color: var(--ink);
 }
 
@@ -292,8 +295,8 @@ function rise() {
 
 .sharecard__note {
   margin-top: 16px;
-  font-size: 16.5px;
-  line-height: 1.5;
+  font-size: 17.5px;
+  line-height: 1.6;
   color: #c9d6cc;
 }
 
