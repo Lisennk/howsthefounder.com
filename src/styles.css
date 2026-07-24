@@ -1,0 +1,246 @@
+:root {
+  --paper: #f6f4ed;
+  --panel: #fdfcf8;
+  --ink: #191713;
+  --ink-soft: #45413a;
+  --muted: #7c766a;
+  --line: #e2ddd0;
+  --accent: #3d5a4c;
+  --accent-ink: #2c4238;
+  --accent-soft: #e3e9e2;
+  --warn: #a04b32;
+  --warn-soft: #f3e4dd;
+
+  --serif: "Newsreader", Georgia, serif;
+  --mono: "Azeret Mono", ui-monospace, monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 21px;
+  line-height: 1.55;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--paper);
+}
+
+.shell {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.screen {
+  width: 100%;
+  max-width: 620px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 64px 0 48px;
+}
+
+.screen--top {
+  justify-content: flex-start;
+  padding-top: 96px;
+}
+
+/* --- typography --- */
+
+.kicker {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: clamp(31px, 6.5vw, 54px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  margin-bottom: 28px;
+}
+
+h1 em,
+.accent-italic {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent-ink);
+}
+
+h2 {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.prose p {
+  margin-bottom: 1.1em;
+  color: var(--ink-soft);
+}
+
+.prose p:last-child {
+  margin-bottom: 0;
+}
+
+.prose strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.small {
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* --- buttons --- */
+
+.btn {
+  appearance: none;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 15px 30px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn:hover {
+  background: var(--accent-ink);
+  border-color: var(--accent-ink);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(25, 23, 19, 0.14);
+}
+
+.btn:active {
+  transform: translateY(0) scale(0.98);
+  box-shadow: 0 2px 6px rgba(25, 23, 19, 0.1);
+  transition-duration: 0.08s;
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--ink);
+}
+
+.btn--ghost:hover {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+  transform: none;
+}
+
+/* --- screen transitions --- */
+
+.phase-enter-active {
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.phase-leave-active {
+  transition: opacity 0.28s ease, transform 0.28s ease;
+  position: absolute;
+  width: 100%;
+}
+
+.phase-enter-from {
+  opacity: 0;
+  transform: translateY(20px);
+  filter: blur(3px);
+}
+
+.phase-leave-to {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+.phase-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- reveal stagger (results) --- */
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rise {
+  animation: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 18px;
+  }
+  .screen {
+    padding: 32px 0 28px;
+  }
+  .screen--top {
+    padding-top: 56px;
+  }
+  h1 {
+    margin-bottom: 20px;
+  }
+  .kicker {
+    margin-bottom: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

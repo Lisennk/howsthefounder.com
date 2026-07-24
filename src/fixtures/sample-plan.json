@@ -1,0 +1,88 @@
+{
+  "readout": "The thing that jumps out isn't any single answer — it's a combination. You're a solo founder. If the company failed today, your household faces real hardship within six months. And you're hiding the true state of your finances from your partner or family, rounding things up when they ask. Stack those three and you get a specific kind of exposure: the person who will absorb the fallout with you is the one person you've decided not to let see it coming. That's not protecting them. That's removing your most important early-warning system and carrying the whole load on a single set of shoulders that already told me they're running on empty.\n\nUnderneath that, the depletion answers are unambiguous. No seven days off in a year. No single uninterrupted day on one kind of work you can even remember. You need a drink, a joint, or hours of scrolling just to switch your brain off, an empty Sunday makes you reach for work, and the hobbies you used to love have gone quiet. You also told me you've made important decisions knowing you were too depleted to make them well — which means the depletion is already showing up in your output, not just your mood. What's genuinely working: you're not chasing the hypomanic highs, you don't assume everyone has a hidden agenda, and good news still lands as good news rather than dread. That's a founder whose wiring is basically sound and badly under-maintained, not one who's coming apart. One more thing — you told me you answered some of this less than honestly. Noted. The fact that you flagged it is more honest than most people manage, and I'd bet the questions you softened are the two we're circling anyway.",
+  "patterns": [
+    {
+      "title": "You are the only backup",
+      "insight": "No co-founder, real financial hardship within six months if it fails, and you're concealing the finances from the people at home. A solo founder is already a single point of failure; hiding the numbers means nobody around you can help price the risk or catch a mistake early. You've made the loneliest possible version of this role even lonelier, and you did it on purpose."
+    },
+    {
+      "title": "Metrics are running your nervous system",
+      "insight": "You said someone could predict your mood on a given day just from the company's dashboard, and you feel 'behind' even when your own numbers are improving. When your internal state is a live feed of external metrics, you can't tell the difference between a bad day and a bad business. That corrupts decisions — you'll overreact to noise and underweight signal because everything registers as personal."
+    },
+    {
+      "title": "No off-switch that isn't chemical",
+      "insight": "A drink, a joint, or hours of scrolling to power down; an empty Sunday you have to fill with work; no full day off in a year. You've outsourced your recovery to depressants and dopamine because you never built a real one. The cost is that you're always either on or numbed, never actually restored, and restoration is where judgment gets rebuilt overnight."
+    },
+    {
+      "title": "Quitting is framed as a moral failure",
+      "insight": "You said shutting down would make you a bad person and would feel like letting everyone down — and separately, that you've privately wanted to stop but kept going. When continuing is a matter of virtue rather than expected value, you lose the ability to make the shut-down-or-persevere call on the merits. That's the single most expensive decision a founder ever makes, and you've pre-loaded it with guilt."
+    },
+    {
+      "title": "The answer you wouldn't give",
+      "insight": "You'd rather not say whether you've had depression this year, and around it sit the tells: hobbies gone dormant, weeks that blur, wanting to stop, deciding while depleted. I'm not going to diagnose you from a form. But that cluster is exactly what a real energy leak looks like, and it taxes every hour you work whether or not it has a name."
+    }
+  ],
+  "one_thing": {
+    "action": "Book an appointment with a psychiatrist or therapist this week and keep it. Opening line when you call or email: \"I'm a founder under a lot of load, my energy and interest have dropped off, and I want a professional read on what's going on.\"",
+    "why": "You wouldn't say whether you've been depressed this year, and everything around that answer — dormant hobbies, blurring weeks, deciding while too depleted, wanting to stop — points at an energy leak that's taxing every decision you make. If it's treatable and you treat it, you get back capacity across the whole company at once, which no single roadmap item can match. Founders who get evaluated don't get softer; they usually get sharper."
+  },
+  "today": [
+    {
+      "action": "Tonight, tell your partner one true number. Not the whole picture — one. Opening line: \"I've been rounding up when you ask about money, and I don't want to do that anymore. Here's where we actually are.\"",
+      "why": "Concealment is a slow leak that compounds; the longer the gap between what they think and what's true, the worse the eventual correction. Saying one real number tonight restores the channel and stops you carrying the whole balance sheet alone in your head.",
+      "time": "20 minutes"
+    },
+    {
+      "action": "Put your phone in another room at 10:30 tonight and read something that has nothing to do with your industry until you fall asleep.",
+      "why": "You're using substances and scrolling as an off-switch because you never built a clean one. A hard boundary and a boring book do the same job without the cognitive hangover, and sleep is where depleted judgment gets rebuilt.",
+      "time": "none — it replaces time you'd spend scrolling"
+    },
+    {
+      "action": "Call your doctor or dentist and book the visit you've been putting off for six months.",
+      "why": "You've deferred basic maintenance because 'there's no time.' It's a five-minute call that removes a low-grade background worry and keeps a small problem from becoming a founder-sized one.",
+      "time": "5 minutes"
+    }
+  ],
+  "this_week": [
+    {
+      "action": "Keep the mental-health appointment from the One Thing. If the first available slot is weeks out, ask to be put on a cancellation list and book a second option.",
+      "why": "An untreated energy leak taxes every hour you work. This is the highest-leverage item on the page and the one most likely to slip, so it needs a real date, not an intention."
+    },
+    {
+      "action": "Have the full-finances conversation with your partner, building on tonight's one number. Opening line: \"I want to walk you through the whole picture, including the part that scared me to say.\"",
+      "why": "You're financially exposed with no co-founder and no visible net. Making your partner a genuine partner in the numbers gives you a second brain on the biggest risk you carry and ends the drain of maintaining a false version."
+    },
+    {
+      "action": "Block two mornings this week where nobody can book you, for one kind of deep work only. Put them in the calendar as real meetings.",
+      "why": "You couldn't remember your last uninterrupted day on a single type of work. That's an architecture problem, not a workload one, and the fix is structural — protected blocks — not willpower."
+    },
+    {
+      "action": "Write down, in one line, what you'd do with your week if the company didn't exist. Just the question, on paper.",
+      "why": "You said you're not sure who you'd be without it. Starting to answer that on paper is how you separate your identity from the metrics enough to make cold-blooded decisions when they're needed."
+    }
+  ],
+  "three_months": [
+    {
+      "action": "Take one full weekend fully off — no Slack, no email — and prove nothing breaks. Then schedule a genuine seven-day break before the quarter ends.",
+      "outcome": "On day 90 you can point to at least one real disconnection and know, from evidence, whether the company can run 48 hours without you. Right now you don't know, and that not-knowing is itself a risk."
+    },
+    {
+      "action": "Rebuild one dormant hobby into a standing weekly slot, treated as non-negotiable as a board meeting.",
+      "outcome": "By day 90 there's one recurring thing in your life whose value doesn't depend on the company's numbers — a second data source for your own sense of how you're doing."
+    },
+    {
+      "action": "Write the actual shut-down criteria: the runway number and the milestone that would make continuing the wrong call, decided now while calm.",
+      "outcome": "In 90 days you have a written line, made on the merits instead of on guilt, so the highest-stakes decision you'll ever face isn't hostage to 'quitting makes me a bad person.'"
+    },
+    {
+      "action": "If the evaluation leads to treatment, stay in it for the full quarter and track your energy and decision quality against where you are today.",
+      "outcome": "By day 90 you can answer yes or no to whether your baseline energy and focus improved — the clearest ROI test on this whole page."
+    }
+  ],
+  "the_bet": "You're the company's most leveraged asset and the only one without a backup, and you've been running yourself with no maintenance schedule, no visibility for the people who share your risk, and an answer you wouldn't give even to an anonymous form. None of the fixes here ask you to care less or slow down. They ask you to stop running the business on the depleted, isolated, half-hidden version of yourself when a rested, honest, evaluated version is available and demonstrably makes better decisions. The finances you're hiding, the days off you never take, the question you sidestepped — these aren't separate problems, they're the same instinct to carry everything silently until it breaks. You've built something real on that instinct. You won't need it to keep building, and it will eventually cost you the thing you built. The founders who last aren't the ones who carried the most alone; they're the ones who figured out that hiding the load is not the same as bearing it.",
+  "share_line": "The people a founder hides the hard numbers from are usually the exact people who'll have to live with them.",
+  "risk": {
+    "level": "elevated",
+    "note": "Declined to answer the depression question ('I'd rather not say'), with a surrounding cluster of dormant interests, blurred weeks, depletion-driven decisions, and wanting to stop; no suicidal ideation reported (answered No)."
+  }
+}
