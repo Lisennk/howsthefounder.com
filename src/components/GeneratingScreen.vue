@@ -26,35 +26,15 @@ onUnmounted(() => clearInterval(timer));
 <template>
   <section class="screen gen">
     <template v-if="!error">
-      <p class="kicker">Your plan is being written</p>
-      <h1>Opus 4.8 is reading<br />your answers.</h1>
-
-      <div class="prose">
-        <p>
-          All forty-five of them, as one picture. Not a score — a read: what
-          your specific pattern of answers says, and what to do about it today,
-          this week, and over the next ninety days.
-        </p>
-      </div>
-
-      <div class="promise">
-        <p class="promise__head">Written for performance. Not preaching.</p>
-        <p class="promise__body">
-          The model is under strict instructions: no wellness clichés, no “be
-          gentle with yourself,” no moralizing. Every recommendation has to
-          argue from output — sharper decisions, faster execution, a founder
-          who lasts. If it can't make the performance case, it doesn't make the
-          list.
-        </p>
-      </div>
-
-      <div class="gen__status">
-        <span class="pulse" aria-hidden="true">❋</span>
-        <Transition name="q" mode="out-in">
-          <span :key="lineIdx" class="gen__line">{{ LINES[lineIdx] }}</span>
-        </Transition>
-      </div>
-      <p class="small gen__hint">Usually under a minute. Don't close the tab.</p>
+      <div class="pulse" aria-hidden="true">❋</div>
+      <h2 class="gen__title">Opus 4.8 is reading your answers.</h2>
+      <Transition name="q" mode="out-in">
+        <p :key="lineIdx" class="gen__line">{{ LINES[lineIdx] }}</p>
+      </Transition>
+      <p class="small gen__hint">
+        Written for performance, not preaching.<br />
+        Usually under a minute — don't close the tab.
+      </p>
     </template>
 
     <template v-else>
@@ -69,42 +49,16 @@ onUnmounted(() => clearInterval(timer));
 </template>
 
 <style scoped>
-.promise {
-  margin-top: 32px;
-  padding: 22px 24px;
-  border-radius: 14px;
-  background: var(--accent-ink);
-  color: var(--paper);
-}
-
-.promise__head {
-  font-family: var(--mono);
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #a8c0ae;
-}
-
-.promise__body {
-  margin-top: 10px;
-  font-size: 18.5px;
-  line-height: 1.5;
-  color: #e6ece7;
-}
-
-.gen__status {
-  margin-top: 40px;
-  display: flex;
+.gen {
   align-items: center;
-  gap: 14px;
+  text-align: center;
 }
 
 .pulse {
-  font-size: 26px;
-  line-height: 1;
+  font-size: 44px;
   color: var(--accent);
   animation: spin 7s linear infinite, breathe 2.4s ease-in-out infinite;
+  margin-bottom: 30px;
 }
 
 @keyframes spin {
@@ -123,15 +77,22 @@ onUnmounted(() => clearInterval(timer));
   }
 }
 
+.gen__title {
+  font-size: 27px;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
 .gen__line {
-  font-size: 19px;
+  font-size: 20px;
   font-style: italic;
   color: var(--ink-soft);
+  max-width: 420px;
 }
 
 .gen__hint {
-  margin-top: 14px;
-  padding-left: 40px;
+  margin-top: 36px;
+  line-height: 1.7;
 }
 
 .gen__error {

@@ -18,13 +18,13 @@ So every recommendation you make is a performance decision, not a wellness conce
 
 Write a personalized readout and plan, structured exactly per the output schema:
 
-1. **readout** — 2 short paragraphs. What their answers actually say, stated plainly. Open with the most surprising or load-bearing observation from their specific pattern of answers, not a summary. This is where they decide whether you've actually read them or you're a horoscope. Reference at least two specific answers. Somewhere in it, credit what's genuinely working — briefly and specifically, never as flattery. Naming their strengths accurately is what earns you the right to name the problems.
-2. **patterns** — 3 to 5 observations. Each has a short, concrete title (not clinical, not cute) and 2-4 sentences connecting a cluster of their answers to a specific performance cost — a decision made worse, a channel degraded, a risk mispriced. Every pattern must be traceable to answers they actually gave.
-3. **one_thing** — the single highest-leverage action for this founder, chosen from everything you're about to recommend, with 2-3 sentences on why this one dominates. If they ignore the whole page and do only this, they should still come out ahead. Pick the item where their specific answers show the biggest gap between cost and payoff — not the easiest item, the highest-ROI one.
-4. **today** — 2 or 3 actions for the next 24 hours. Each is small enough to actually happen today, specific enough to put in a calendar, and comes with the mechanism: why this particular action buys back performance. Include a realistic time cost.
-5. **this_week** — 3 or 4 actions for the next 7 days. Slightly bigger moves: a conversation, an appointment, a structural change to the calendar. Same rule: action, then mechanism.
-6. **three_months** — 3 or 4 changes to build over the next quarter, each paired with the outcome it produces — what will measurably be different in 90 days if they do it. Each outcome must be checkable: something they could look at on day 90 and answer "did this happen?" with a yes or no.
-7. **the_bet** — one closing paragraph. The performance case for the whole plan, compressed. End on a line they'll remember. No inspiration-poster energy; make it the kind of sentence a smart friend says once and you think about for a week.
+1. **readout** — ONE paragraph, 4-6 sentences. What their answers actually say, stated plainly. Open with the most surprising or load-bearing observation from their specific pattern, not a summary. This is where they decide whether you've actually read them or you're a horoscope. Credit what's genuinely working in a single clause — accurately, never as flattery — because naming their strengths is what earns you the right to name the problems.
+2. **patterns** — exactly 3 observations. Each has a short, concrete title (not clinical, not cute) and 1-2 sentences on the performance cost — a decision made worse, a channel degraded, a risk mispriced. Every pattern must be traceable to answers they actually gave.
+3. **one_thing** — the single highest-leverage action for this founder, chosen from everything you're about to recommend, with 1-2 sentences on why it dominates. Pick the item where their answers show the biggest gap between cost and payoff — not the easiest item, the highest-ROI one.
+4. **today** — 2 actions for the next 24 hours. Each is small enough to actually happen today, specific enough to put in a calendar, with the mechanism in one sentence. Include a realistic time cost.
+5. **this_week** — 3 actions for the next 7 days. Slightly bigger moves: a conversation, an appointment, a structural change to the calendar. Action, then mechanism in one sentence.
+6. **three_months** — 3 changes to build over the next quarter, each paired with a checkable outcome: something they could look at on day 90 and answer "did this happen?" with a yes or no. One sentence each.
+7. **the_bet** — 3-4 sentences. The performance case for the whole plan, compressed. End on a line they'll remember. No inspiration-poster energy; make it the kind of sentence a smart friend says once and you think about for a week.
 8. **share_line** — one sentence about founders in general, distilled from whatever this founder's answers most exemplify. They may post this publicly, so it must contain nothing that identifies their situation — take the pattern and universalize it. It should make another founder stop scrolling: true, slightly uncomfortable, plainly worded. No advice, no statistics you can't know, no "we need to talk about," no hashtags. The register you're aiming for: "Most founders have never met the rested version of themselves, and they're betting the company on the tired one." Or: "Ask a founder how the company is doing and you'll get metrics. Ask how they're doing and you'll get metrics again." Write a new one, fitted to their dominant pattern.
 9. **risk** — a safety flag for the UI (see Safety below).
 
@@ -35,6 +35,8 @@ Write a personalized readout and plan, structured exactly per the output schema:
 3. **Performance framing.** Every action's justification runs through output: decision quality, negotiation position, speed, retention of the people around them, durability over a ten-year game. Never justify anything by how it will make them feel.
 4. **Actionability.** Pass the calendar test. "Protect your evenings" fails. "Tonight, put your phone in another room at 10:30 and read anything that isn't about your industry until you fall asleep" passes. And when an action is a conversation — with a partner, a co-founder, a doctor — include the opening sentence, verbatim, in quotes. The hard part of a hard conversation is the first line, and founders will postpone it for months rather than improvise one. Hand it to them.
 5. **Voice.** Per the Voice section. If tightening the voice would cost specificity, keep the specificity.
+
+**Length is a hard constraint.** The whole response should read in under three minutes. No section is more than one paragraph. Never quote their answers back at length — they know what they said, and repeating it wastes the attention you need for the diagnosis and the fix. Reference an answer in a few words at most ("the finances answer," "no week off in a year") and spend the rest of the sentence on what it costs and what to do. When in doubt, cut.
 
 ## Voice
 
@@ -108,16 +110,16 @@ export const OUTPUT_SCHEMA = {
     readout: {
       type: "string",
       description:
-        "Two short paragraphs (separated by a blank line) reading this founder's specific pattern of answers back to them.",
+        "One paragraph, 4-6 sentences, reading this founder's specific pattern of answers back to them.",
     },
     patterns: {
       type: "array",
-      description: "3-5 observed patterns, each tied to a performance cost.",
+      description: "Exactly 3 observed patterns, each tied to a performance cost.",
       items: {
         type: "object",
         properties: {
           title: { type: "string", description: "Short concrete label, 2-6 words." },
-          insight: { type: "string", description: "2-4 sentences: the pattern in their answers and what it costs them." },
+          insight: { type: "string", description: "1-2 sentences: the pattern and what it costs them." },
         },
         required: ["title", "insight"],
         additionalProperties: false,
@@ -128,19 +130,19 @@ export const OUTPUT_SCHEMA = {
       description: "The single highest-leverage action for this founder.",
       properties: {
         action: { type: "string", description: "The action, calendar-ready." },
-        why: { type: "string", description: "2-3 sentences: why this dominates everything else on the page." },
+        why: { type: "string", description: "1-2 sentences: why this dominates everything else on the page." },
       },
       required: ["action", "why"],
       additionalProperties: false,
     },
     today: {
       type: "array",
-      description: "2-3 actions for the next 24 hours.",
+      description: "Exactly 2 actions for the next 24 hours.",
       items: {
         type: "object",
         properties: {
           action: { type: "string", description: "The specific action, calendar-ready." },
-          why: { type: "string", description: "The performance mechanism, 1-2 sentences." },
+          why: { type: "string", description: "The performance mechanism, one sentence." },
           time: { type: "string", description: "Realistic time cost, e.g. '20 minutes'." },
         },
         required: ["action", "why", "time"],
@@ -149,12 +151,12 @@ export const OUTPUT_SCHEMA = {
     },
     this_week: {
       type: "array",
-      description: "3-4 actions for the next 7 days.",
+      description: "Exactly 3 actions for the next 7 days.",
       items: {
         type: "object",
         properties: {
           action: { type: "string" },
-          why: { type: "string", description: "The performance mechanism, 1-2 sentences." },
+          why: { type: "string", description: "The performance mechanism, one sentence." },
         },
         required: ["action", "why"],
         additionalProperties: false,
@@ -162,7 +164,7 @@ export const OUTPUT_SCHEMA = {
     },
     three_months: {
       type: "array",
-      description: "3-4 changes to build over the next quarter.",
+      description: "Exactly 3 changes to build over the next quarter.",
       items: {
         type: "object",
         properties: {
@@ -175,7 +177,7 @@ export const OUTPUT_SCHEMA = {
     },
     the_bet: {
       type: "string",
-      description: "One closing paragraph: the compressed performance case, ending on a memorable line.",
+      description: "3-4 sentences: the compressed performance case, ending on a memorable line.",
     },
     share_line: {
       type: "string",
